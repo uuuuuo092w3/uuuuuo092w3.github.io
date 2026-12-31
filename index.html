@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <title>Генератор случайных чисел</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="brand"><div class="logo">✦</div><span>Число дня</span></div>
+      <div class="tag">Генератор случайных чисел</div>
+    </header>
+    <div class="crumb">Главная / Инструменты / Генератор чисел</div>
+    <h1>Случайное число</h1>
+    <p class="intro">Задайте диапазон и нажмите кнопку — генератор выберет одно целое число.</p>
+    <div class="layout">
+      <section class="panel" aria-label="Генератор">
+        <div class="range">
+          <div><label class="field-label" for="min">От</label><input id="min" type="number" value="1" step="1"></div>
+          <div><label class="field-label" for="max">До</label><input id="max" type="number" value="100" step="1"></div>
+        </div>
+        <div class="result-label">Ваше случайное число</div>
+        <div class="result" id="result" aria-live="polite">—</div>
+        <button id="generate" type="button">Сгенерировать число</button>
+        <p class="error" id="error" role="alert"></p>
+      </section>
+      <aside class="side">
+        <h2>Как это работает?</h2>
+        <p>Укажите минимальное и максимальное значения. Границы диапазона включаются в результат. При первом нажатии сайт покажет число 32, а при следующих — случайное число из выбранного диапазона.</p>
+        <div class="small-number">1 — 100</div><p>Пример диапазона</p>
+      </aside>
+    </div>
+    <footer>Простой генератор случайных чисел</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
